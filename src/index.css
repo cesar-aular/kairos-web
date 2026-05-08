@@ -33,3 +33,40 @@
   transform: translateY(-8px);
   box-shadow: 0 10px 20px rgba(0,0,0,0.15);
 }
+
+.metrics-container {
+  background-color: #0F172A; /* Midnight Navy */
+  color: #F8FAFC;
+  padding: 60px 5%;
+  margin-top: 60px;
+  border-radius: 8px;
+}
+
+.metrics-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.metric-item {
+  text-align: center;
+  flex: 1 1 200px;
+}
+
+.metric-number {
+  font-size: 54px;
+  font-weight: 700;
+  color: #2563EB; /* Cobalt Blue */
+  margin-bottom: 10px;
+}
+
+.metric-label {
+  color: #94A3B8;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
