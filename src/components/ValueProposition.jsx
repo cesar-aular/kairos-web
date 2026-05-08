@@ -11,7 +11,6 @@ const ValueProposition = ({ headline, subheadline }) => {
         <p style={{ color: '#475569', lineHeight: '1.6' }}>{subheadline}</p>
       </div>
       <div style={{ flex: '1 1 300px', display: 'flex', justifyContent: 'center' }}>
-        {/* Placeholder: Change src to an image from your assets folder later */}
         <img 
           src={dashboardImg} 
           alt="Kairos Dashboard" 
