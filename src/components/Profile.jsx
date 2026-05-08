@@ -1,8 +1,7 @@
 import { Link } from 'react-router-dom';
-import { developerData } from '../data/data'; // Ensure this path points to your data file
+import { developerData } from '../data/data';
 import profileImg from '../assets/prof-pic.jpeg';
 
-// El componente que recibe los datos como props
 const DeveloperCard = ({ name, career, city, github }) => {
   return (
     <div className="shadow-box bordered-section animated-card" style={{ padding: '40px', maxWidth: '450px', margin: '60px auto', textAlign: 'center', backgroundColor: '#fff' }}>

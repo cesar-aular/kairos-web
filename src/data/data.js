@@ -1,4 +1,3 @@
-// Funcionalidades principales (Home)
 export const featuresData = [
   {
     id: 1,
@@ -20,7 +19,6 @@ export const featuresData = [
   }
 ];
 
-// Datos del perfil obligatorio del alumno (Perfil.jsx)
 export const developerData = {
   name: "César Aular", 
   career: "Ingeniería Civil Informática",
@@ -28,9 +26,6 @@ export const developerData = {
   github: "https://github.com/cesar-aular" 
 };
 
-// --- NUEVOS DATOS PARA LA EXPANSIÓN ---
-
-// Servicios Analíticos Avanzados (Analitica.jsx)
 export const analyticsData = [
   {
     id: 1,
@@ -46,7 +41,6 @@ export const analyticsData = [
   }
 ];
 
-// Perfiles del Equipo de Kairos (Equipo.jsx)
 export const teamData = [
   {
     id: 1,

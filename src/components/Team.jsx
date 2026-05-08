@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { teamData } from '../data/data';
 
-// Componente hijo que recibe props (Suma puntos en la rúbrica)
 const TeamCard = ({ role, name, background }) => {
   return (
     <div className="shadow-box animated-card bordered-section" style={{ padding: '40px', backgroundColor: '#fff', flex: '1 1 300px', textAlign: 'left' }}>

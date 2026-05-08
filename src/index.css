@@ -1,4 +1,3 @@
-/* Utiliza fuente acorde al contexto obtenida de Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
 
 * {
@@ -8,7 +7,6 @@
   font-family: 'Inter', sans-serif;
 }
 
-/* Aplica sombras en cajas y barra superior mediante CSS */
 .shadow-box {
   box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
@@ -19,13 +17,11 @@
   z-index: 100;
 }
 
-/* Aplica bordes según contexto usando CSS */
 .bordered-section {
   border: 1px solid #e2e8f0;
   border-radius: 8px;
 }
 
-/* Incluye un componente con animación usando CSS (transform/transition) sin librerías adicionales */
 .animated-card {
   transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
 }
@@ -35,7 +31,7 @@
 }
 
 .metrics-container {
-  background-color: #0F172A; /* Midnight Navy */
+  background-color: #0F172A;
   color: #F8FAFC;
   padding: 60px 5%;
   margin-top: 60px;
@@ -59,7 +55,7 @@
 .metric-number {
   font-size: 54px;
   font-weight: 700;
-  color: #2563EB; /* Cobalt Blue */
+  color: #2563EB;
   margin-bottom: 10px;
 }
 
