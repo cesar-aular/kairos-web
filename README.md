@@ -20,4 +20,4 @@ Dado el contexto de la evaluación (construcción de sitio web estático):
 * **Datos Estáticos:** La información renderizada en las tarjetas de soluciones y métricas proviene de un archivo de datos local (`src/data/data.js`), actuando como *dummy data* para simular el consumo de una API en un entorno de producción.
 
 ## Enlace de Producción
-* **Vercel:** [Pega tu link de Vercel aquí]
+* **Vercel:** https://kairos-web-lilac.vercel.app/
