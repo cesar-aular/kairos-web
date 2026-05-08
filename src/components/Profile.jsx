@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { developerData } from '../data/data'; // Ensure this path points to your data file
-import profileImg from '../assets/profile-pic.png';
+import profileImg from '../assets/prof-pic.jpeg';
 
 // El componente que recibe los datos como props
 const DeveloperCard = ({ name, career, city, github }) => {
@@ -26,11 +26,6 @@ const DeveloperCard = ({ name, career, city, github }) => {
 const Profile = () => {
   return (
     <div style={{ backgroundColor: '#f8fafc', minHeight: '100vh' }}>
-      <nav className="shadow-topbar" style={{ display: 'flex', justifyContent: 'space-between', padding: '20px 5%', alignItems: 'center', backgroundColor: '#fff' }}>
-        <h1 style={{ color: '#2563eb', margin: 0 }}>Kairos</h1>
-        <Link to="/" style={{ textDecoration: 'none', color: '#0f172a', fontWeight: '600' }}>Volver al Inicio</Link>
-      </nav>
-      
       <div style={{ padding: '0 5%' }}>
         <DeveloperCard {...developerData} />
       </div>

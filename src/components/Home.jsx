@@ -5,12 +5,7 @@ import ValueProposition from './ValueProposition';
 const Home = () => {
   return (
     <div style={{ backgroundColor: '#fff', minHeight: '100vh', paddingBottom: '40px' }}>
-      {/* Barra superior */}
-      <nav className="shadow-topbar" style={{ display: 'flex', justifyContent: 'space-between', padding: '20px 5%', alignItems: 'center', backgroundColor: '#fff' }}>
-        <h1 style={{ color: '#2563eb', margin: 0, fontWeight: '700' }}>Kairos</h1>
-        <Link to="/perfil" style={{ textDecoration: 'none', color: '#0f172a', fontWeight: '600' }}>Perfil Desarrollador</Link>
-      </nav>
-
+      
       <main style={{ padding: '0 5%', maxWidth: '1200px', margin: '0 auto' }}>
         
         {/* Componente de Propuesta de Valor (Ángulo B2B Inmobiliario) */}

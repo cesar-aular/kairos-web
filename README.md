@@ -16,7 +16,7 @@ El proyecto cumple estrictamente con todos los requerimientos de la Evaluación 
 
 ## Notas de Alcance y Prototipado
 Dado el contexto de la evaluación (construcción de sitio web estático):
-* **Activos Gráficos:** Las imágenes utilizadas en la interfaz de usuario y perfiles son de carácter referencial y fueron generadas mediante Inteligencia Artificial para propósitos de maquetado rápido.
+* **Activos Gráficos:** Las imágenes utilizadas en la interfaz de usuario y perfiles son de carácter referencial y fueron generadas mediante Inteligencia Artificial.
 * **Datos Estáticos:** La información renderizada en las tarjetas de soluciones y métricas proviene de un archivo de datos local (`src/data/data.js`), actuando como *dummy data* para simular el consumo de una API en un entorno de producción.
 
 ## Enlace de Producción
